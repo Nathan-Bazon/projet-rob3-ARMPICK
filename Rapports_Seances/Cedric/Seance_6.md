@@ -6,4 +6,5 @@ Cependant, une des pièces était un peu trop courte pour pouvoir s'emboîter av
 
 J'ai ensuite commencé le design des déchets avec des faces plus ou moins plates.
 
+![robot monté](./Robot_monté.jpg)
 ![Collage des cales](./1000027853.jpg)
