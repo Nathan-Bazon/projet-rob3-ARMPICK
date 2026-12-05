@@ -7,4 +7,4 @@ Suite à ça, j'ai décidé de continuer la création des pièces du bout du rob
 
 Nous avons également mis les dernières pièces du robot à imprimer afin de pouvoir commencer le montage du robot dans l'après midi.
 
-![Pièces du robot fusion]
+![Pièces du robot fusion](./Capture%20d'écran%202026-12-05%20220050.png)
