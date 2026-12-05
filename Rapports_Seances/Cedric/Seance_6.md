@@ -8,4 +8,4 @@ J'ai ensuite commencé le design des déchets avec des faces plus ou moins lisse
 
 ![robot monté](./Robot_monté.jpg)
 ![Collage des cales](./1000027853.jpg)
-![création déchets](./Capture d'écran 2026-12-05 221101.png)
+![création déchets](./Capture_d_écran_2026-12-05_221101.png)
