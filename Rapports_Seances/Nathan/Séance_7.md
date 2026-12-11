@@ -8,6 +8,6 @@ externe dédiée de 5V 8A avec masse commune (GND) pour supporter les appels de 
 
 ![Pièce_modifiée](./pièce1112.png)
 
-![Circuit_automatique](/image.jpg)
+![Circuit_automatique](./image.jpg)
 
 ![Robot](./akgaign.jpg)
