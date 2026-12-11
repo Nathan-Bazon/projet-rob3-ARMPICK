@@ -6,10 +6,9 @@ externe dédiée de 5V 8A avec masse commune (GND) pour supporter les appels de 
 : chaque axe a d'abord été vérifié individuellement sur des plages d'angles réduites, avant d'exécuter avec succès un mouvement coordonné et simultané des trois moteurs, confirmant ainsi la cohérence mécanique et 
 électrique du bras.
 
-![Pièce 3D](.\<img width="1254" height="635" alt="Capture d&#39;écran 2026-12-11 085222" src="https://github.com/user-attachments/assets/b8ddedad-8ce6-4ebe-a7d6-8166de4ff0e4" />
-)
+![pièce1112](.\pièce1112.png)
 
-![Circuit_Arduino](\image.jpg)
+![image](\image.jpg)
 
-![Tour](.\akgaign.jpg)
+![akgaign](.\akgaign.jpg)
 
