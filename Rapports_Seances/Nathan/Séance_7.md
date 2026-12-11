@@ -6,9 +6,8 @@ externe dédiée de 5V 8A avec masse commune (GND) pour supporter les appels de 
 : chaque axe a d'abord été vérifié individuellement sur des plages d'angles réduites, avant d'exécuter avec succès un mouvement coordonné et simultané des trois moteurs, confirmant ainsi la cohérence mécanique et 
 électrique du bras.
 
-![pièce1112](.\pièce1112.png)
+![Pièce_modifiée](./pièce1112.png)
 
-![image](\image.jpg)
+![Circuit_automatique](/image.jpg)
 
-![akgaign](.\akgaign.jpg)
-
+![Robot](./akgaign.jpg)
