@@ -9,4 +9,4 @@ J'ai aussi mis en route l'impression des dernières pièces du robot pour la pro
 
 [robot monté](./robot_monté_socle.jpeg)
 
-[robot qui bouge](robot_qui_bouge.mp4)
+[robot qui bouge](./robot_qui_bouge.mp4)
