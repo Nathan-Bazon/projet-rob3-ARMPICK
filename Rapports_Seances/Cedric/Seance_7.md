@@ -1,3 +1,4 @@
+
 # Compte rendu - Séance 7 (Cédric)
 Lors de cette séance, nous avons récupéré la pièce ajusté lancé la dernière fois pour continuer le montage du robot.
 
@@ -9,4 +10,4 @@ J'ai aussi mis en route l'impression des dernières pièces du robot pour la pro
 
 [robot monté](./robot_monté_socle.jpeg)
 
-[robot qui bouge](./robot_qui_bouge.mp4)
+https://github.com/user-attachments/assets/268af68b-9e56-42b0-a7fc-06f0084e33ec
