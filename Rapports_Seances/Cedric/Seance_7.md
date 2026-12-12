@@ -6,5 +6,7 @@ Nous avons également ajusté une autre autre pièce, puis nous l'avons imprimé
 J'ai aussi mis en route l'impression des dernières pièces du robot pour la prochaine fois.
 
 [montage électrique relié au moteur](./schéma_électrique_avec_moteur.jpeg)
+
 [robot monté](./robot_monté_socle.jpeg)
+
 [robot qui bouge](robot_qui_bouge.mp4)
